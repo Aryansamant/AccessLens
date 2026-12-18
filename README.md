@@ -163,3 +163,7 @@ experiences using native Apple technologies.
 ## Detailed Architecture
 
 [System Architecture and AI Pipelines](docs/ARCHITECTURE.md)
+
+## Evaluation Results
+
+[AI Evaluation and Performance Report](docs/EVALUATION.md)
