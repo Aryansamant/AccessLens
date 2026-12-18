@@ -159,3 +159,7 @@ On-device Intelligence, Computer Vision and iOS Development.
 Building accessible, intelligent and privacy-focused
 experiences using native Apple technologies.
 
+
+## Detailed Architecture
+
+[System Architecture and AI Pipelines](docs/ARCHITECTURE.md)
