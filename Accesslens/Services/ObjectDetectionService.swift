@@ -75,3 +75,4 @@ nonisolated final class ObjectDetectionService {
         }
     }
 }
+
